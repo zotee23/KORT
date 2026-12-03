@@ -1,0 +1,379 @@
+:root {
+  --kort-white: #ffffff;
+  --kort-bg: #f4f1ea;
+  --kort-card: #faf8f4;
+  --kort-surface: #eae5dc;
+  --kort-ink: #1e1e1c;
+  --kort-muted: #66635c;
+  --kort-navy: #162b40;
+  --kort-crimson: #b81d24;
+  --kort-border: #ddd7cc;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--kort-bg);
+  color: var(--kort-ink);
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+h1, h2, h3, h4, h5, h6, .editorial-font {
+  font-family: 'Montserrat', sans-serif;
+  letter-spacing: 0.04em;
+}
+
+.text-muted {
+  color: var(--kort-muted) !important;
+}
+
+.border-top,
+.border-bottom,
+.border {
+  border-color: var(--kort-border) !important;
+}
+
+@media (min-width: 1200px) {
+  .container {
+    max-width: 1380px;
+    padding-left: 2.5rem;
+    padding-right: 2.5rem;
+  }
+}
+
+.kort-navbar {
+  background-color: var(--kort-card);
+  border-bottom: 1px solid var(--kort-border);
+  padding: 1.1rem 0;
+}
+
+.kort-brand {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 800;
+  font-size: 2rem;
+  letter-spacing: 0.14em;
+  color: var(--kort-crimson) !important;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+.kort-nav-link {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--kort-ink) !important;
+  margin: 0 1.1rem;
+  transition: color 0.2s ease;
+}
+
+.kort-nav-link:hover,
+.kort-nav-link.active {
+  color: var(--kort-crimson) !important;
+}
+
+.kort-subbar {
+  background-color: var(--kort-bg);
+  border-bottom: 1px solid var(--kort-border);
+  padding: 0.85rem 0;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.kort-subbar a {
+  color: var(--kort-ink);
+  text-decoration: none;
+  margin-right: 1.5rem;
+  transition: color 0.2s ease;
+}
+
+.kort-subbar a:hover {
+  color: var(--kort-crimson);
+}
+
+.index-num {
+  display: inline-block;
+  border-bottom: 2px solid var(--kort-ink);
+  padding-bottom: 2px;
+  margin-left: 0.65rem;
+  color: var(--kort-ink);
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.index-num:hover {
+  border-color: var(--kort-crimson);
+  color: var(--kort-crimson);
+}
+
+.vertical-tag {
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 800;
+  font-size: 2.8rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--kort-ink);
+  line-height: 1;
+  user-select: none;
+}
+
+.editorial-hero {
+  position: relative;
+  padding: 3.5rem 0 5rem;
+  overflow: hidden;
+}
+
+.editorial-hero h1 {
+  font-size: clamp(2.4rem, 3.6vw, 3.4rem) !important;
+  line-height: 1.1 !important;
+}
+
+.navy-backdrop {
+  background-color: var(--kort-navy);
+  color: var(--kort-white);
+}
+
+.editorial-photo {
+  width: 100%;
+  object-fit: cover;
+  border-radius: 0;
+  display: block;
+}
+
+.editorial-card {
+  background-color: var(--kort-card);
+  border: 1px solid var(--kort-border);
+  border-radius: 0;
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.editorial-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--kort-navy);
+}
+
+.editorial-card img {
+  border-radius: 0;
+  height: 260px;
+  width: 100%;
+  object-fit: cover;
+}
+
+.btn-kort-primary {
+  background-color: var(--kort-navy);
+  color: var(--kort-white);
+  border: 1px solid var(--kort-navy);
+  border-radius: 0;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 0.7rem 1.4rem;
+  transition: all 0.2s ease;
+}
+
+.btn-kort-primary:hover {
+  background-color: var(--kort-crimson);
+  border-color: var(--kort-crimson);
+  color: var(--kort-white);
+}
+
+.btn-kort-outline {
+  background-color: transparent;
+  color: var(--kort-ink);
+  border: 1px solid var(--kort-ink);
+  border-radius: 0;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 0.7rem 1.4rem;
+  transition: all 0.2s ease;
+}
+
+.btn-kort-outline:hover {
+  background-color: var(--kort-ink);
+  color: var(--kort-card);
+}
+
+.form-control, .form-select {
+  background-color: var(--kort-card);
+  color: var(--kort-ink);
+  border-radius: 0;
+  border: 1px solid #cbc4b8;
+  padding: 0.65rem 0.85rem;
+  font-size: 0.9rem;
+}
+
+.form-control:focus, .form-select:focus {
+  background-color: var(--kort-white);
+  border-color: var(--kort-navy);
+  box-shadow: none;
+}
+
+.section-label {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--kort-crimson);
+}
+
+.slot-btn {
+  border: 1px solid var(--kort-ink);
+  border-radius: 0;
+  background-color: var(--kort-card);
+  color: var(--kort-ink);
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 0.65rem 0.5rem;
+  width: 100%;
+  transition: all 0.15s ease;
+}
+
+.slot-btn:hover:not(:disabled) {
+  background-color: var(--kort-navy);
+  border-color: var(--kort-navy);
+  color: var(--kort-white);
+}
+
+.slot-btn.selected {
+  background-color: var(--kort-crimson);
+  border-color: var(--kort-crimson);
+  color: var(--kort-white);
+}
+
+.slot-btn:disabled {
+  background-color: var(--kort-surface);
+  border-color: var(--kort-border);
+  color: #9b968c;
+  text-decoration: line-through;
+  cursor: not-allowed;
+}
+
+.badge-kort {
+  border-radius: 0;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 0.4em 0.75em;
+}
+
+.nav-tabs {
+  border-bottom-color: var(--kort-border);
+}
+
+.nav-tabs .nav-link.active {
+  background-color: var(--kort-card);
+  border-color: var(--kort-border) var(--kort-border) var(--kort-card);
+}
+
+.table {
+  color: var(--kort-ink);
+}
+
+.modal-content {
+  background-color: var(--kort-card);
+}
+
+.kort-footer {
+  background-color: var(--kort-navy);
+  color: var(--kort-white);
+  padding: 3.5rem 0 2.5rem;
+  margin-top: 5rem;
+}
+
+.kort-footer a {
+  color: #cbd5e1;
+  text-decoration: none;
+  font-size: 0.85rem;
+  transition: color 0.2s ease;
+}
+
+.kort-footer a:hover {
+  color: var(--kort-white);
+}
+
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  #receiptPrintArea, #receiptPrintArea * {
+    visibility: visible;
+  }
+  #receiptPrintArea {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+  }
+}
+
+.hero-stat-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid rgba(255, 255, 255, 0.22);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.22);
+  margin: 1rem 0 1.4rem;
+}
+
+.hero-stat-item {
+  padding: 0.9rem 0.5rem;
+  border-right: 1px solid rgba(255, 255, 255, 0.22);
+  text-align: left;
+}
+
+.hero-stat-item:last-child {
+  border-right: none;
+  padding-right: 0;
+}
+
+.hero-stat-item:first-child {
+  padding-left: 0;
+}
+
+.hero-stat-number {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 800;
+  font-size: clamp(1.6rem, 2.2vw, 2.35rem);
+  line-height: 1.05;
+  color: #ffffff;
+  font-variant-numeric: tabular-nums;
+}
+
+.hero-stat-label {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #cbd5e1;
+  margin-top: 0.35rem;
+}
+
+.kort-o-macron {
+  position: relative;
+  display: inline-block;
+}
+
+.kort-o-macron::before {
+  content: "";
+  position: absolute;
+  top: 0.08em;
+  left: 0.08em;
+  right: 0.14em;
+  height: 0.09em;
+  background-color: currentColor;
+}
